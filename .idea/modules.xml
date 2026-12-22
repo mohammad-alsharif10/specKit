@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/rent-fe/rent-fe.iml" filepath="$PROJECT_DIR$/rent-fe/rent-fe.iml" />
+      <module fileurl="file://$PROJECT_DIR$/rentMobile/rentMobile.iml" filepath="$PROJECT_DIR$/rentMobile/rentMobile.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/specKit.iml" filepath="$PROJECT_DIR$/.idea/specKit.iml" />
+    </modules>
+  </component>
+</project>
